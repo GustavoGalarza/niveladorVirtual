@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#222222"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/tvTitulo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Nivelador Virtual"
+        android:textColor="#FFFFFF"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="12dp"/>
+
+    <TextView
+        android:id="@+id/tvGradosX"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Inclinación X: 0°"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:layout_below="@id/tvTitulo"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="24dp"/>
+
+    <TextView
+        android:id="@+id/tvGradosY"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Inclinación Y: 0°"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:layout_below="@id/tvGradosX"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="8dp"/>
+
+    <!-- Marco del nivel -->
+    <FrameLayout
+        android:id="@+id/marcoNivel"
+        android:layout_width="300dp"
+        android:layout_height="300dp"
+        android:layout_centerInParent="true"
+        android:background="@android:color/darker_gray">
+
+        <!-- Burbuja -->
+        <ImageView
+            android:id="@+id/burbuja"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:layout_gravity="center"
+            android:background="@drawable/circulo_burbuja" />
+
+    </FrameLayout>
+
+</RelativeLayout>
